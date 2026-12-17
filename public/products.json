@@ -1,0 +1,131 @@
+[
+  {
+    "id": "airpods",
+    "title": "AirPods Pro 2",
+    "name": "AirPods Pro 2",
+    "category": "audio",
+    "categoryLabel": "Наушники",
+    "price": 1000,
+    "description": "Беспроводные наушники с активным шумоподавлением, адаптивным режимом прозрачности и пространственным аудио.",
+    "shortDescription": "Беспроводные наушники с активным шумоподавлением.",
+    "image": "https://raw.githubusercontent.com/Almazer228/kr4-js-shop/main/images/images%20%281%29.jpeg",
+    "srcSet": "https://raw.githubusercontent.com/Almazer228/kr4-js-shop/main/images/responsive/airpods-480.jpeg 480w, https://raw.githubusercontent.com/Almazer228/kr4-js-shop/main/images/responsive/airpods-960.jpeg 960w",
+    "sizes": "(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw",
+    "fallbackImage": "/images/airpods.svg",
+    "alt": "Беспроводные наушники Apple AirPods Pro 2",
+    "isAvailable": true,
+    "features": [
+      "Активное шумоподавление",
+      "Bluetooth",
+      "Пространственное аудио"
+    ],
+    "specs": [
+      [
+        "Производитель",
+        "Apple"
+      ],
+      [
+        "Тип устройства",
+        "Беспроводные наушники"
+      ],
+      [
+        "Подключение",
+        "Bluetooth"
+      ],
+      [
+        "Шумоподавление",
+        "Активное"
+      ],
+      [
+        "Назначение",
+        "Музыка, звонки и повседневное использование"
+      ]
+    ]
+  },
+  {
+    "id": "macbook",
+    "title": "MacBook Air M4 256GB",
+    "name": "MacBook Air M4 256GB",
+    "category": "laptop",
+    "categoryLabel": "Ноутбуки",
+    "price": 1500,
+    "description": "Тонкий и лёгкий ноутбук с чипом Apple M4 и SSD на 256 ГБ для учёбы и работы.",
+    "shortDescription": "Ноутбук для учёбы, работы и повседневных задач.",
+    "image": "https://raw.githubusercontent.com/Almazer228/kr4-js-shop/main/images/macbook.jpeg",
+    "srcSet": "https://raw.githubusercontent.com/Almazer228/kr4-js-shop/main/images/responsive/macbook-480.jpeg 480w, https://raw.githubusercontent.com/Almazer228/kr4-js-shop/main/images/responsive/macbook-960.jpeg 960w",
+    "sizes": "(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw",
+    "fallbackImage": "/images/macbook.svg",
+    "alt": "Ноутбук Apple MacBook Air M4",
+    "isAvailable": true,
+    "features": [
+      "Чип Apple M4",
+      "SSD 256 ГБ",
+      "Тонкий корпус"
+    ],
+    "specs": [
+      [
+        "Производитель",
+        "Apple"
+      ],
+      [
+        "Модель",
+        "MacBook Air M4"
+      ],
+      [
+        "Накопитель",
+        "SSD 256 ГБ"
+      ],
+      [
+        "Процессор",
+        "Apple M4"
+      ],
+      [
+        "Назначение",
+        "Учёба, работа и повседневные задачи"
+      ]
+    ]
+  },
+  {
+    "id": "gpu",
+    "title": "MSI GeForce RTX 2060 SUPER",
+    "name": "MSI GeForce RTX 2060 SUPER",
+    "category": "video",
+    "categoryLabel": "Видеокарты",
+    "price": 2000,
+    "description": "Видеокарта с 8 ГБ видеопамяти GDDR6 для компьютерных игр и графических задач.",
+    "shortDescription": "Видеокарта с 8 ГБ видеопамяти GDDR6.",
+    "image": "https://raw.githubusercontent.com/Almazer228/kr4-js-shop/main/images/video.jpeg",
+    "srcSet": "https://raw.githubusercontent.com/Almazer228/kr4-js-shop/main/images/responsive/video-480.jpeg 480w, https://raw.githubusercontent.com/Almazer228/kr4-js-shop/main/images/responsive/video-960.jpeg 960w",
+    "sizes": "(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw",
+    "fallbackImage": "/images/gpu.svg",
+    "alt": "Видеокарта MSI GeForce RTX 2060 SUPER",
+    "isAvailable": true,
+    "features": [
+      "8 ГБ GDDR6",
+      "Серия GeForce RTX",
+      "Для игр и графики"
+    ],
+    "specs": [
+      [
+        "Производитель",
+        "MSI"
+      ],
+      [
+        "Модель",
+        "GeForce RTX 2060 SUPER"
+      ],
+      [
+        "Видеопамять",
+        "8 ГБ GDDR6"
+      ],
+      [
+        "Тип устройства",
+        "Видеокарта"
+      ],
+      [
+        "Назначение",
+        "Компьютерные игры и графические задачи"
+      ]
+    ]
+  }
+]
